@@ -1,0 +1,6 @@
+import "../shared/base.form" as base
+form east {
+  field allow: flag "许可"
+  text "东片🚧"
+  include base.section("东片", allow)
+}

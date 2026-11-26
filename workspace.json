@@ -1,0 +1,11 @@
+{
+  "forms": [
+    "district/east.form",
+    "district/west.form",
+    "district/south.form"
+  ],
+  "libraries": [
+    "shared/base.form",
+    "shared/remarks.form"
+  ]
+}

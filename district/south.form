@@ -1,0 +1,4 @@
+form south {
+  field allow: flag "许可"
+  require allow
+}

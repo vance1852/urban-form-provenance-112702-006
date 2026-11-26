@@ -1,0 +1,7 @@
+import "../shared/base.form" as base
+form west {
+  field allow: text "旧许可"
+  field note: decimal "票据号"
+  include base.section("西片", permit)
+  replace note using base.replacement()
+}

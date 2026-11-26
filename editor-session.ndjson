@@ -1,0 +1,8 @@
+{"op": "open", "doc": "district/west.form", "rev": 1}
+{"op": "open", "doc": "shared/remarks.form", "rev": 1}
+{"op": "request", "id": "r-44", "feature": "actions", "doc": "district/west.form", "rev": 1}
+{"op": "edit", "doc": "shared/remarks.form", "rev": 2, "start": [1, 13], "end": [1, 20], "text": "新区"}
+{"op": "replace_all", "doc": "district/west.form", "rev": 2, "text": "import \"../shared/base.form\" as base\nform west {\n  include base.section(\"西片\",\n}\n"}
+{"op": "request", "id": "r-45", "feature": "preview", "doc": "district/west.form", "rev": 2}
+{"op": "apply", "request": "r-44", "doc": "district/west.form", "rev": 2}
+{"op": "replace_all", "doc": "district/west.form", "rev": 3, "text": "import \"../shared/base.form\" as base\nform west {\n  field permit: flag \"许可\"\n  include base.section(\"西片\", permit)\n}\n"}

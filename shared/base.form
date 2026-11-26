@@ -1,0 +1,8 @@
+import "remarks.form" as copy
+fragment section(mark:text, consent:field) {
+  field note: text "补充说明"
+  include copy.terms(mark, consent)
+}
+fragment replacement() {
+  field note: decimal "说明编号"
+}

@@ -1,0 +1,4 @@
+fragment terms(mark:text, consent:field) {
+  text "场所🚧 ${mark}的用途声明"
+  require consent
+}
